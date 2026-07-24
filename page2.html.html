@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>قائمة بأزرار منفصلة</title>
+    <style>
+
+.footer-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 16px;
+}
+
+
+.modern-dev-footer {
+    background: linear-gradient(135deg, #071205, #0e5e04); /* تدرج أخضر زمردي ساحر */
+    color: #0c0708;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    box-shadow: 0 -5px 15px rgba(177, 199, 31, 0.1);
+    direction: rtl; /* لدعم اللغة العربية بشكل صحيح */
+}
+
+
+
+/* أنيميشن الأيقونة */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.my-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #644c0f;
+    color: #911616;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.my-button:hover {
+    background-color: #094f03;
+}
+
+
+
+
+
+
+p{background-color: rgb(7, 116, 39);}
+
+
+h1{color: #37ae05d6;}
+h1{background-color: rgb(1, 8, 1);}
+img{size:50px;
+width: 220px;}
+
+
+
+
+        body { font-family: Arial, sans-serif; padding: 30px; text-align: center; background-color: #169c0a99; }
+        label { font-size: 18px; font-weight: bold; display: block; margin-bottom: 10px; }
+        select { padding: 12px; font-size: 16px; border-radius: 6px; border: 1px solid rgb(175, 22, 22); width: 250px; cursor: pointer; margin-bottom: 20px; }
+        
+        /* تنسيق عام لجميع الأزرار */
+        .invoice-btn {
+            display: none; /* مخفية افتراضياً */
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            text-decoration: none;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(24, 98, 9, 0.1);
+            margin: 0 auto;
+            width: fit-content;
+        }
+        
+        /* ألوان مخصصة ومنفصلة لكل زر */
+        #electricityBtn { background-color: #2ddf59; color: #000; } /* أصفر للكهرباء */
+        #waterBtn { background-color: #08e35c; } /* أزرق للمياه */
+        #phoneBtn { background-color: #28a745; } /* أخضر للهاتف */
+    </style>
+</head>
+<body>
+
+    <label for="invoiceSelect">  <h1>   اختر نوع الفاتورة:</h1></label>
+    <select id="invoiceSelect" onchange="showSpecificButton()">
+        <option value="">-- اختر نوع الفاتورة --</option>
+        <option value="electricity">فاتورة كهرباء</option>
+        <option value="water">فاتورة مياه</option>
+        <option value="phone">فاتورة هاتف</option>
+    </select>
+
+    <!-- الأزرار المنفصلة (ضع روابطك في خاصية href) -->
+    <div class="btn-container">
+        <a id="electricityBtn" class="invoice-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdfBUcLb1q3tyqHf5i8PJPj2YOFtRcMhdbexEekVXc6YyxQbg/viewform?usp=publish-editor" target="_blank">الانتقال لدفع الكهرباء ⚡️</a>
+        <a id="waterBtn" class="invoice-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdITdwsXLHMQMZZQ9njTMe3mBwuA311fEZtmmHRoORztG1xWA/viewform?usp=publish-editor">الانتقال لدفع المياه 💧</a>
+        <a id="phoneBtn" class="invoice-btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc4FfK-RF9HIq3TpuyXaEmcb_PXCZkikrm7UlraYYbqrrA70Q/viewform?usp=publish-editor" target="_blank">الانتقال لدفع الهاتف 📞</a>
+    </div>
+
+
+    <hr/>
+ 
+<div class="box" id="myBox">
+  <div class="content">
+    
+ 
+  </div>
+</div>
+
+    <script>
+
+
+ 
+ 
+
+
+
+
+
+
+
+
+
+
+        function showSpecificButton() {
+            var selectedValue = document.getElementById("invoiceSelect").value;
+            
+            // إخفاء جميع الأزرار أولاً عند كل تغيير
+            document.getElementById("electricityBtn").style.display = "none";
+            document.getElementById("waterBtn").style.display = "none";
+            document.getElementById("phoneBtn").style.display = "none";
+
+            // إظهار الزر المنفصل الخاص بالخيار المحدد فقط
+            if (selectedValue === "electricity") {
+                document.getElementById("electricityBtn").style.display = "block";
+            } else if (selectedValue === "water") {
+                document.getElementById("waterBtn").style.display = "block";
+            } else if (selectedValue === "phone") {
+                document.getElementById("phoneBtn").style.display = "block";
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+    </script>
+    </br>
+</br>
+</br>
+<p align="center">
+<!-- إذا كانت الصورة داخل مجلد اسمه images -->
+
+<img src="images/photo_2022-07-22_01-45-59.jpg" alt="وصف الصورة">
+</p>
+</br>
+<footer class="modern-dev-footer">
+    <div class="footer-content">
+        <span class="dev-icon">💻</span>
+        <p>المطور <a href="#" target="_blank" class="dev-name"> Eng Muhammad Masood</a> &copy; 2026</p>
+</body>
